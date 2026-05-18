@@ -1,0 +1,18 @@
+=========================================
+            CINEBOOK TICKET              
+=========================================
+
+Booking ID: #6
+Transaction ID: 42DE6DED
+
+Movie: Tiger
+Date: 2026-05-10
+Time: 18:30:00
+Screen ID: 1
+
+Seats Booked: H6, H7, H8
+Total Paid: Rs. 1500.0
+
+=========================================
+        Thank you for booking!           
+=========================================
